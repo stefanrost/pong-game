@@ -1,5 +1,5 @@
-</div align="center">
-# pong-game
+<div align="center">
+  ## pong-game
 </div>
 
 A simple Pong game in HTML, CSS and JavaScript | Un Pong sencillo en HTML, CSS y JavaScript.
@@ -24,8 +24,7 @@ At start we have a simple Menu with 3 options to choose: singleplayer, multiplay
 
 </div>
 
-<div align="center">
-  <div style="max-width: 600px; text-align: left;">
+<div style="max-width: 600px; text-align: left;">
 
 In Single-Player Mode, you play against the computer (AI).
 
@@ -36,7 +35,6 @@ In Single-Player Mode, you play against the computer (AI).
 
 The AI automatically tracks the ball and moves its paddle to try to return it.
 
-  </div>
 </div>
 
 <img width="846" height="426" alt="Grabación 2026-12-07 224823" src="https://github.com/user-attachments/assets/adf159b1-5cb5-4c56-948d-abd3113dd165" />
