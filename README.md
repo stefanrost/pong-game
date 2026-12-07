@@ -17,4 +17,16 @@ At start we have a simple Menu with 3 options to choose: singleplayer, multiplay
 | **Spacebar** | Pause / Resume the game |
 | **ESC** | Return to the main menu |
 
+## Example: Single-Player Game (vs. AI)
+
+In Single-Player Mode, you play against the computer (AI).
+
+- **Player:** Controls the left paddle using `W` and `S`.
+- **AI Opponent:** Automatically controls the right paddle.
+- **Objective:** Score points by getting the ball past your opponent's paddle.
+- **Winner:** The first player to reach the target score wins the match.
+
+The AI automatically tracks the ball and moves its paddle to try to return it.
+
+
 <img width="846" height="426" alt="Grabación 2026-12-07 224823" src="https://github.com/user-attachments/assets/adf159b1-5cb5-4c56-948d-abd3113dd165" />
