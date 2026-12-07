@@ -5,17 +5,21 @@ At start we have a simple Menu with 3 options to choose: singleplayer, multiplay
 
 <img width="846" height="427" alt="image" src="https://github.com/user-attachments/assets/a905e923-f31e-46ed-bdbc-b43dece048d6" />
 
-## Controls
-
-| Key | Action |
-|:---:|---|
-| **W** | Move the left paddle up |
-| **S** | Move the left paddle down |
-| **↑** | Move the right paddle up (Two-Player Mode) |
-| **↓** | Move the right paddle down (Two-Player Mode) |
-| **R** | Restart the game |
-| **Spacebar** | Pause / Resume the game |
-| **ESC** | Return to the main menu |
+<div align="center">
+  
+  ## Controls
+  
+  | Key | Action |
+  |:---:|---|
+  | **W** | Move the left paddle up |
+  | **S** | Move the left paddle down |
+  | **↑** | Move the right paddle up (Two-Player Mode) |
+  | **↓** | Move the right paddle down (Two-Player Mode) |
+  | **R** | Restart the game |
+  | **Spacebar** | Pause / Resume the game |
+  | **ESC** | Return to the main menu |
+  
+</div>
 
 ## Example: Single-Player Game (vs. AI)
 
